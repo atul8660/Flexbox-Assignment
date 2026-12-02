@@ -1,0 +1,97 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    max-width: 800px;
+    margin: 30px auto;
+    padding: 20px;
+    background-color: white;
+}
+
+h2 {
+    font-weight: normal;
+}
+
+p {
+    margin-bottom: 5px;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+}
+
+.container {
+    display: flex;
+    background-color: #031e3b;
+    padding: 15px;
+    margin-bottom: 12px;
+}
+
+
+.child {
+    background-color: #0078d4;
+    color: white;
+    padding: 18px 16px;
+    font-size: 13px;
+}
+
+.green {
+    background-color: #39936e;
+}
+
+.orange {
+    background-color: #ff8522;
+}
+
+.example1 .child {
+    flex: 0 1 auto;
+}
+
+.example2 .child {
+    flex: 1;
+}
+
+.example3 .child {
+    flex: 1;
+}
+
+.example3 .child:last-child {
+    flex: 2.3;
+}
+
+.example4 .child:nth-child(2) {
+    flex: 1;
+}
+
+.example5 .child {
+    flex: 0 0 auto;
+}
+
+.example6 .child:last-child {
+    flex-grow: 1;
+}
+
+.example7 {
+    align-items: stretch;
+}
+
+.example7 .child:nth-child(2) {
+    flex: 1.2;
+}
+
+.example7 .child:last-child {
+    flex: 1;
+}
+
+ 
+.example8 {
+    flex-wrap: wrap;
+}
+
+.example8 .child:last-child {
+    flex-basis: 100%;
+}
